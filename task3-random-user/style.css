@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #e9f4ff, #f8eaff);
+  color: #263248;
+}
+
+.user-card {
+  width: 100%;
+  max-width: 390px;
+  padding: 32px 28px;
+  text-align: center;
+  background: #ffffff;
+  border-radius: 22px;
+  box-shadow: 0 16px 45px rgba(35, 55, 90, 0.15);
+}
+
+.eyebrow {
+  margin-bottom: 22px;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+#user-img {
+  display: block;
+  width: 132px;
+  height: 132px;
+  margin: 0 auto 18px;
+  border: 5px solid #e6edff;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #eef2f7;
+}
+
+#user-name {
+  margin-bottom: 18px;
+  font-size: 25px;
+  overflow-wrap: anywhere;
+}
+
+.detail {
+  margin: 10px 0;
+  color: #526174;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+#new-user-btn {
+  width: 100%;
+  margin-top: 22px;
+  padding: 13px 18px;
+  border: none;
+  border-radius: 10px;
+  background: #5268d8;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+#new-user-btn:hover:not(:disabled) {
+  background: #3f52bd;
+  transform: translateY(-2px);
+}
+
+#new-user-btn:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+#status {
+  min-height: 18px;
+  margin-top: 14px;
+  color: #64748b;
+  font-size: 12px;
+}
